@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --color-primario: #fdd6b2;
+    --color-secundario: #4a0219;
+    --color-terciario: #7a0836;
+    --color-fondo: #f4f4f4;
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+header{
+    background-color: var(--color-primario);
+    box-shadow: 0px 3px 10px var(--color-secundario);  
+    
+}
+.nav-bar{
+    display: flex;
+    padding: 1.5rem 6rem;
+    justify-content: space-between;
+    list-style: none;
+}
+.foto-perfil-container{
+    display: flex;
+    align-items: center;
+}
+.foto-perfil{
+
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+.nav-list{
+    display: flex;
+    align-items: center;
+   
+}
+.nav-list ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap:2rem;
+}
+.nav-item{
+    margin:0 15px;
+}
+.nav-link{
+    text-decoration: none;
+    color: var(--color-secundario);
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+.nav-item a{
+    text-decoration: none;
+    color:#6f4e37;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight:300;
+}
+.login-button button{
+   
+    padding:10px 15px;
+    border-radius: 5px;
+    background-color: #d4a788;
+    border: 2px solid #d4a788;
+    box-shadow: 2px 2px 5px rgba(233, 205, 245, 0.2);
+    
+}
+.login-button button a{
+    text-decoration: none;
+    color:#ffffff;
+    font-weight: 500;
+    font-size: 1.1rem;   
+
+}
+.mobile-menu-icon{
+        display: none;
+        
+}
+.mobile-menu{
+        display:none;
+        
+}
+
+
+@media screen and (max-width: 650px) {
+   
+      .nav-bar{
+        padding: 1.5rem 4rem;
+    }
+    .nav-item{
+        display: none;
+    }   
+    .login-button{
+        display: none;
+    }
+    .mobile-menu-icon{
+        display: block;
+    }
+    .mobile-menu-icon button{
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+    .mobile-menu ul{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding-bottom: 1rem;
+      
+    }   
+    .mobile-menu .nav-item{
+        display: block;
+        padding: 1.2rem;
+
+    }
+    .mobile-menu .login-button {
+        display: block;
+        padding: 1rem 2rem;
+    }
+    .mobile-menu .login-button button{
+        width: 100%;
+    }
+    .open{
+        display: block;
+       
+    }
+}
